@@ -12,7 +12,7 @@ Aqui no escritório, a gente cuida para que o patrimônio da sua família esteja
 
 Por isso, queremos te apresentar a *Paula Bauab*, planejadora financeira independente. Ela ajuda pessoas que ganham bem, mas sentem que o dinheiro escapa, a organizar o fluxo de caixa, o custo de vida e as metas de curto, médio e longo prazo, sem vender produtos financeiros. [Incluir 1 frase da Paula sobre a principal dor dos clientes dela.]
 
-Todo mês, ela faz rodas de conversa on-line para falar de dinheiro de um jeito leve e sem julgamentos. E, em janeiro, vamos fazer uma roda juntas: *[tema escolhido]*, no dia *30/01, às [horário]*.
+Todo mês, ela faz rodas de conversa on-line para falar de dinheiro de um jeito leve e sem julgamentos. E, em janeiro, vamos fazer uma roda juntas: *[tema escolhido]*, no dia *23/01, às [horário]*.
 
 Quer receber o convite ou conhecer o trabalho da Paula? É só responder esta mensagem. 🤍
 
@@ -35,7 +35,7 @@ Por isso, quero te apresentar o *MP Advocacia*, da advogada *Marianna Pinaud* (O
 
 O trabalho começa pelo *Diagnóstico Estratégico Patrimonial*, uma conversa para entender a sua família, o seu patrimônio e o que precisa de cuidado primeiro.
 
-E, em janeiro, faremos uma roda de conversa juntas: *[tema escolhido]*, no dia *30/01, às [horário]*. Quer receber o convite? É só me responder. 🤍
+E, em janeiro, faremos uma roda de conversa juntas: *[tema escolhido]*, no dia *23/01, às [horário]*. Quer receber o convite? É só me responder. 🤍
 
 ---
 
