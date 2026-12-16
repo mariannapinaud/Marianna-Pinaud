@@ -33,3 +33,7 @@ Elementos
 Voz
 - Autoridade refinada, elegante, acolhedora. Plural institucional no marketing ("nós", "nosso escritório").
 - Frase de assinatura: "Vocês cuidam da família. Eu cuido para que o patrimônio chegue inteiro a cada um."
+
+Links
+- Avaliação no Google (para enviar a clientes): https://search.google.com/local/writereview?placeid=ChIJ48pm8PCHmQARHzzsVZcvSIQ
+- Perfil no Google Maps: MP ADVOCACIA - Advogada Marianna Pinaud · Rua dos Acadêmicos, 39, sala 2, Piratininga, Niterói/RJ (nota 5,0 · 20 avaliações em 16/12/2026)

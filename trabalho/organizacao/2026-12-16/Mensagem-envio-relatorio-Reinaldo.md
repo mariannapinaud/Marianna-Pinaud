@@ -16,7 +16,7 @@ Queria te fazer uma pergunta rápida: **como você chegou até nós?** Foi por i
 
 E um pedido especial: se a nossa conversa foi útil para você, ficaremos muito felizes se puder **avaliar o nosso escritório no Google**. Leva menos de um minuto e é muito importante para nós, porque ajuda outras pessoas que estão passando por um momento parecido a nos encontrar.
 
-👉 [LINK DE AVALIAÇÃO DO GOOGLE]
+👉 https://search.google.com/local/writereview?placeid=ChIJ48pm8PCHmQARHzzsVZcvSIQ
 
 Qualquer dúvida que surgir, é só me chamar.
 
