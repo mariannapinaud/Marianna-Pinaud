@@ -1,4 +1,4 @@
-FICHA DA MARCA · Atualizada em: 11/12/2026
+FICHA DA MARCA · Atualizada em: 16/12/2026
 
 Identidade visual NOVA (substitui a antiga: marrom #4D2A0A, #6D3914, caramelo #AB7843, rosé #B89581, bege #D7BDA6, fontes Cinzel e Poppins). Não usar mais a antiga.
 Fonte: Gerador de Propostas do MP Advocacia (marca.json, 10/12/2026).
@@ -17,6 +17,13 @@ Fontes
 Logo
 - Monograma MP + "MARIANNA PINAUD · ADVOCACIA", em champanhe #C9AD84 sobre o bordô
 - Arquivos no Drive: pasta "_marca-marianna-backup" (monograma-champagne.svg, assinatura-champagne.svg, marianna.jpg)
+
+Documentos para leitura (relatórios, pareceres, propostas longas)
+- Fundo bege claro #F4ECE1 (não usar fundo bordô: fica pesado para ler)
+- Blocos off-white #FDFBF7 com filete champanhe #C9AD84
+- Títulos e textos em bordô #350A14; rótulos em dourado escuro #9C7A4E
+- Logo em bordô #47101F; faixa bordô na borda esquerda
+- Bordô #350A14 só como destaque pontual (ex.: caixa de data)
 
 Elementos
 - Faixa vertical champanhe na borda esquerda da página
