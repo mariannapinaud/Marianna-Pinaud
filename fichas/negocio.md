@@ -10,8 +10,9 @@ Cliente principal: famílias e casais com patrimônio a proteger (união estáve
 Preços:
 - Consulta inicial: R$ 400,00, abatida dos honorários se o cliente fechar.
 - Honorários nunca são informados ao vivo na reunião: a proposta escrita e o relatório da reunião saem até o dia seguinte.
-- Sempre com 30% de entrada.
-- Formas de pagamento: Pix à vista com 10% de desconto, 3× no Pix ou até 12× no cartão.
+- Pix à vista: 10% de desconto.
+- Parcelado: sempre 30% de entrada + saldo em 3× no Pix ou até 12× no cartão (encargos da operadora). A consulta é abatida da entrada.
+- Pacote (mais de 1 serviço contratado junto): 5% de desconto adicional sobre o total; à vista, 15% no total (10% + 5%).
 - Tabela por serviço: [a confirmar]
 
 Fluxo comercial: reunião → relatório da reunião (até o dia seguinte) → proposta de honorários + Estudo de Viabilidade (modelo do José Luiz) → retornos em 2, 7 e 15 dias.
@@ -22,8 +23,10 @@ Diferencial: especialista, não generalista. Métodos próprios, profundidade t�
 
 Regras do setor: Código de Ética e Disciplina da OAB e Provimento CFOAB 205/2021 (publicidade: sem promessa de resultado, sem mercantilização); sigilo profissional; LGPD.
 
-Equipe: Marianna Pinaud (advogada titular) · Miriam [função a confirmar]
+Equipe:
+- Marianna Pinaud: advogada titular.
+- Miriam: assistente (comercial e operacional). Responde os clientes no WhatsApp. Função ainda sem pessoa contratada: hoje quem faz é a Marianna. Tudo que for tarefa de atendimento no WhatsApp, retorno comercial e rotina operacional fica registrado em nome da Miriam.
 Ferramentas: Gmail, Google Drive, Google Agenda, Gemini (transcrição das reuniões), Claude.
 
 Objetivo dos próximos 3 meses: [a confirmar]
-A definir: tabela por serviço, função da Miriam, objetivo dos próximos 3 meses, peso de cada canal.
+A definir: tabela por serviço, objetivo dos próximos 3 meses, peso de cada canal.

@@ -9,4 +9,6 @@ REGRAS DA CASA · Atualizada em: 17/12/2026
 7. Link de avaliação do Google só para quem já é cliente.
 8. Mensagem de envio de relatório lembra que a reunião é sigilosa e protegida por lei.
 9. Identidade visual antiga (marrom/caramelo, Cinzel/Poppins) não se usa mais.
-10. Toda proposta de honorários prevê 30% de entrada.
+10. Toda proposta de honorários prevê 30% de entrada no parcelado (saldo em 3× Pix ou até 12× no cartão); à vista no Pix, 10% de desconto.
+11. Mais de 1 serviço contratado junto: 5% de desconto adicional pelo pacote (à vista, 15% no total).
+12. Tarefas de atendimento no WhatsApp, retorno comercial e rotina operacional são registradas para a Miriam (assistente), mesmo enquanto a Marianna faz.
