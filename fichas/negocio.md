@@ -1,6 +1,6 @@
 FICHA DO NEGÓCIO · Atualizada em: 17/12/2026
 
-Negócio: MP Advocacia (Marianna Pinaud Sociedade Individual de Advocacia) · Rua dos Acadêmicos, nº 39, sala 2, Piratininga, Niterói/RJ, CEP 24350-400
+Negócio: MP ADVOCACIA · Rua dos Acadêmicos, nº 39, sala 2, Piratininga, Niterói/RJ, CEP 24350-400
 Responsável: Marianna Pinaud, OAB/RJ 165.279 · 16 anos de atuação
 O que vende: Direito de Família, planejamento patrimonial e sucessório, regularização imobiliária e holdings.
 Métodos próprios: Proteção Conjugal™, Legado Protegido™ e Patrimônio Seguro™, sempre precedidos pelo Diagnóstico Estratégico Patrimonial.
